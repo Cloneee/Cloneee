@@ -4,6 +4,8 @@
 
 <h2> Hey there! I'm Huy.</h2>
 
+📄 &nbsp;**Portfolio and CV:** [cv.nguyenthanhhuy.io.vn](https://cv.nguyenthanhhuy.io.vn)
+
 <h3> 👨🏻‍💻 &nbsp;About Me </h3>
 
 - 🤔 &nbsp; Exploring new technologies and developing software solutions, make the world easier to live.
@@ -49,6 +51,7 @@
 <h3> 🤝🏻 &nbsp;Connect with Me </h3>
 
 <p align="center">
+<a href="https://cv.nguyenthanhhuy.io.vn"><img alt="Website" src="https://img.shields.io/badge/Website-cv.nguyenthanhhuy.io.vn-black?style=flat-square&logo=googlechrome&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/thanh-huy-nguyễn-7a32b3212/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Nguyễn%20Thanh%20Huy-blue?style=flat-square&logo=linkedin"></a>
 <a href="https://www.fb.com/NTH.Clone"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-NTH.Clone-blue?style=flat-square&logo=facebook"></a>
 <a href="mailto:thanhhuyn.0@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-thanhhuyn.0@gmail.com-blue?style=flat-square&logo=gmail"></a>
