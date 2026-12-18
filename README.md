@@ -29,15 +29,19 @@ Based in Ho Chi Minh City. Open to remote, hybrid or relocation roles.
 
 ## Stack
 
-| Area | Tools |
+<p align="center">
+  <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=ts,js,kotlin,java,rust,go,angular,react,nextjs,tauri,nodejs,express,postgres,mongodb,redis,sqlite,docker,nginx,linux,grafana,vitest&perline=11" />
+</p>
+
+| Area | Stack |
 | --- | --- |
-| Automotive | OBD-II, CAN, K-Line, OEM special functions, DTC and live data, VCI over USB and BLE |
-| Languages | TypeScript, JavaScript, Kotlin, Java, Rust, Go |
-| Frontend and apps | Angular, Ionic, React, Next.js, Tauri, Kotlin Multiplatform |
-| Backend | Node.js, Express, Go |
-| Data | PostgreSQL, MariaDB, MongoDB, Redis, InfluxDB, SQLite |
-| Infra | Docker, Kaniko, Nginx, Linux, Grafana, Loki |
-| Testing | Vitest, Karma, k6 |
+| 🚗 Automotive | <img alt="OBD-II" src="https://img.shields.io/badge/OBD--II-CC0000?style=for-the-badge"> <img alt="CAN" src="https://img.shields.io/badge/CAN-CC0000?style=for-the-badge"> <img alt="K-Line" src="https://img.shields.io/badge/K--Line-CC0000?style=for-the-badge"> <img alt="OEM Special Functions" src="https://img.shields.io/badge/OEM%20Special%20Functions-CC0000?style=for-the-badge"> <img alt="VCI · USB · BLE" src="https://img.shields.io/badge/VCI%20%C2%B7%20USB%20%C2%B7%20BLE-CC0000?style=for-the-badge&logo=bluetooth&logoColor=white"> |
+| 💬 Languages | <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"> <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"> |
+| 📱 Frontend & apps | <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"> <img alt="Ionic" src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"> <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white"> <img alt="Kotlin Multiplatform" src="https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"> |
+| ⚙️ Backend | <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"> <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"> <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"> |
+| 🗄️ Data | <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"> <img alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white"> <img alt="InfluxDB" src="https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"> |
+| ☁️ Infra & ops | <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"> <img alt="Kaniko" src="https://img.shields.io/badge/Kaniko-FFA600?style=for-the-badge"> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"> <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"> <img alt="Loki" src="https://img.shields.io/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white"> |
+| 🧪 Testing | <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"> <img alt="Karma" src="https://img.shields.io/badge/Karma-56C5A0?style=for-the-badge"> <img alt="k6" src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white"> |
 
 ## Currently
 
