@@ -1,58 +1,51 @@
+<h1 align="center">Nguyen Thanh Huy</h1>
+
 <p align="center">
-  <img src="/Terminal.gif">
+  <b>Full Stack Engineer · Automotive Diagnostics</b><br/>
+  I build the software between the vehicle and the technician.
 </p>
 
-<h2> Hey there! I'm Huy.</h2>
+<p align="center">
+  <a href="https://cv.nguyenthanhhuy.io.vn"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-cv.nguyenthanhhuy.io.vn-000000?style=flat-square&logo=googlechrome&logoColor=white"></a>
+  <a href="https://cv.nguyenthanhhuy.io.vn/cv/"><img alt="CV" src="https://img.shields.io/badge/CV-one%20page-000000?style=flat-square&logo=readthedocs&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/huy-nguy%E1%BB%85n-thanh-7a32b3212/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Nguyen%20Thanh%20Huy-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:contact@nguyenthanhhuy.io.vn"><img alt="Email" src="https://img.shields.io/badge/Email-contact%40nguyenthanhhuy.io.vn-555555?style=flat-square&logo=maildotru&logoColor=white"></a>
+</p>
 
-📄 &nbsp;**Portfolio and CV:** [cv.nguyenthanhhuy.io.vn](https://cv.nguyenthanhhuy.io.vn)
+## About
 
-<h3> 👨🏻‍💻 &nbsp;About Me </h3>
+Full stack engineer at the Vietnam subsidiary of [Innova Electronics](https://www.innova.com), a US automotive diagnostics company. I work across the whole path from raw CAN and K-Line frames to the Android app, SDK, lab tooling and backend behind Innova's SDS series scan tools.
 
-- 🤔 &nbsp; Exploring new technologies and developing software solutions, make the world easier to live.
-- 🎓 &nbsp; Working as Software Engineering at Innova Electronics.
-- 💼 &nbsp; Freelancer with passion about new techonlogy.
-- 🌱 &nbsp; Interested in Cloud Platform, Database Design and Web Application development.
+Based in Ho Chi Minh City. Open to remote, hybrid or relocation roles.
 
-<h3> 🛠 &nbsp;Tech Stack</h3>
+## Highlights
 
-- 🌐 &nbsp;
-  ![HTML5](https://img.shields.io/badge/-HTML5-333333?style=flat&logo=HTML5)
-  ![CSS](https://img.shields.io/badge/-CSS-333333?style=flat&logo=CSS3&logoColor=1572B6)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript)
-  ![Bootstrap](https://img.shields.io/badge/-Bootstrap-333333?style=flat&logo=bootstrap&logoColor=563D7C)
-  ![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-  ![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-  ![Electron](https://img.shields.io/badge/-Electron-333333?style=flat&logo=electron)
-- 🛢 &nbsp;
-  ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
-  ![SQLite](https://img.shields.io/badge/-SQLite-333333?style=flat&logo=sqlite)
-  ![MongoDB](https://img.shields.io/badge/-MongoDB-333333?style=flat&logo=mongodb)
-- ⚙️ &nbsp;
-  ![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-  ![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
-  ![Markdown](https://img.shields.io/badge/-Markdown-333333?style=flat&logo=markdown)
-- 🔧 &nbsp;
-  ![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-333333?style=flat&logo=visual-studio-code&logoColor=007ACC)
-- 🖥 &nbsp;
-  ![Illustrator](https://img.shields.io/badge/-Illustrator-333333?style=flat&logo=adobe-illustrator)
-  ![Photoshop](https://img.shields.io/badge/-Photoshop-333333?style=flat&logo=adobe-photoshop)
-  ![InDesign](https://img.shields.io/badge/-InDesign-333333?style=flat&logo=adobe-indesign)
+- **Sole engineer on the Passthru Virtual Tool.** Took it from requirements to a live product: on-device and web clients, an encrypted API and backend. Patent application in progress.
+- **Led a 4-person team** building the Android tablet diagnostic app and its protocol library: OBD-II and OEM scans, DTCs, live data and special functions across 85+ makes.
+- **Field bugs fixed in under 24 hours, down from 3–5 days.** Designed the logging and tracing system that captures every ECU frame, tap and app event in the field, encrypted and uploaded automatically.
+- **Lab tooling** that lets QA, support and firmware reproduce field bugs without the customer's vehicle: log decryptor, ADB/TCP command sender, serial-to-TCP bridge to the VCI.
+- **Security by design.** Threat model and controls for the Virtual Tool API: AES-256-GCM payloads, replay protection, Redis rate limits and quotas, failing closed.
+- **Up to 3x faster** real-time web product at Kie.IO: found per-request database inserts with k6 and batched them through a Redis queue.
 
-<br/>
+## Stack
 
-<a href="https://github.com/Cloneee">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Cloneee&theme=buefy&show_icons=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cloneee&theme=buefy&layout=compact" />
-</a>
+| Area | Tools |
+| --- | --- |
+| Automotive | OBD-II, CAN, K-Line, OEM special functions, DTC and live data, VCI over USB and BLE |
+| Languages | TypeScript, JavaScript, Kotlin, Java, Rust, Go |
+| Frontend and apps | Angular, Ionic, React, Next.js, Tauri, Kotlin Multiplatform |
+| Backend | Node.js, Express, Go |
+| Data | PostgreSQL, MariaDB, MongoDB, Redis, InfluxDB, SQLite |
+| Infra | Docker, Kaniko, Nginx, Linux, Grafana, Loki |
+| Testing | Vitest, Karma, k6 |
 
-<br/>
+## Currently
 
-<h3> 🤝🏻 &nbsp;Connect with Me </h3>
+- Working on diagnostics software for Innova's SDS50, SDS70, SDS100 and 7111 series
+- Studying for AWS Certified Solutions Architect – Associate (SAA-C03)
+
+---
 
 <p align="center">
-<a href="https://cv.nguyenthanhhuy.io.vn"><img alt="Website" src="https://img.shields.io/badge/Website-cv.nguyenthanhhuy.io.vn-black?style=flat-square&logo=googlechrome&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/thanh-huy-nguyễn-7a32b3212/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Nguyễn%20Thanh%20Huy-blue?style=flat-square&logo=linkedin"></a>
-<a href="https://www.fb.com/NTH.Clone"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-NTH.Clone-blue?style=flat-square&logo=facebook"></a>
-<a href="mailto:thanhhuyn.0@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-thanhhuyn.0@gmail.com-blue?style=flat-square&logo=gmail"></a>
+  Hiring? Full CV at <a href="https://cv.nguyenthanhhuy.io.vn">cv.nguyenthanhhuy.io.vn</a> · <a href="mailto:contact@nguyenthanhhuy.io.vn">contact@nguyenthanhhuy.io.vn</a>
 </p>
